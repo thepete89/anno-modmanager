@@ -12,8 +12,4 @@ func NewModioApi(conf *config.AMMConfig) *AMMModioApi {
 	return &AMMModioApi{conf: conf}
 }
 
-func (api *AMMModioApi) InitModioApi() {
-
-}
-
 // TODO implement modio api

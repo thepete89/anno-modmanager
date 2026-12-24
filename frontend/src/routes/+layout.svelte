@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from "$app/state";
 	import "../app.css";
-	import favicon from "$lib/assets/favicon.svg";
+	import favicon from "#lib/assets/favicon.svg";
 	import { Navigation } from "@skeletonlabs/skeleton-svelte";
 	import { HouseIcon, SettingsIcon, CastleIcon, StarIcon, LayoutList } from "@lucide/svelte";
 	
@@ -23,7 +23,7 @@
   <!-- --- -->
   <Navigation layout="rail">
     <Navigation.Header>
-      <div class="aspect-square w-full max-w-[84px] flex flex-col items-center gap-0.5">
+      <div class="aspect-square w-full max-w-21 flex flex-col items-center gap-0.5">
         <CastleIcon class="size-5" />
         <span class="text-xs text-center">Anno Mod Manager</span>
       </div>

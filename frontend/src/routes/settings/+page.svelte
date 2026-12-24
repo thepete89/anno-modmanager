@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { PageProps } from './$types';
     import { FolderOpenIcon, SaveIcon } from '@lucide/svelte';
-    import { AMMConfig } from '$lib/bindings/anno-modmanager/core/config';
+    import { AMMConfig } from '#lib/bindings/anno-modmanager/core/config/index.ts';
     let { data }: PageProps = $props();
 
     let modfolder = $derived(data.appConfig.modfolder);
