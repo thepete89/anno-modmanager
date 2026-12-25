@@ -15,6 +15,7 @@ func ReadJsonFile(file *os.File) string {
 	for scanner.Scan() {
 		builder.WriteString(scanner.Text())
 	}
+	_ = scanner.Err()
 	return builder.String()
 }
 

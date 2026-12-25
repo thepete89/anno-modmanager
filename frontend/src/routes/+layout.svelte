@@ -9,10 +9,10 @@
 
 	const links = [
 		{ label: 'Mods', href: '/', icon: HouseIcon },
-    { label: 'Subscriptions', href: '/', icon: StarIcon },
-    { label: 'Collections', href: '/', icon: LayoutList }
+    { label: 'Subscriptions', href: '/subscriptions', icon: StarIcon },
+    { label: 'Collections', href: '/collections', icon: LayoutList }
 	];
-  let anchorRail = 'btn hover:preset-tonal aspect-square w-full max-w-[84px] flex flex-col items-center gap-0.5';
+  //let anchorRail = 'btn hover:preset-tonal aspect-square w-full max-w-[84px] flex flex-col items-center gap-0.5';
 </script>
 
 <svelte:head>
@@ -31,19 +31,19 @@
     <Navigation.Content>
       <Navigation.Menu>
         {#each links as link (link)}
-          {@const Icon = link.icon}
-          <a href={link.href} class={[anchorRail, link.href === page.url.pathname && "preset-tonal-primary"]}>
+          {const Icon = link.icon}
+          <Navigation.TriggerAnchor href={link.href} class={{"preset-filled-primary-500": page.url.pathname == link.href}}>
             <Icon class="size-5" />
-            <span class="text-xs">{link.label}</span>
-          </a>
+            <Navigation.TriggerText>{link.label}</Navigation.TriggerText>
+          </Navigation.TriggerAnchor>
         {/each}
       </Navigation.Menu>
     </Navigation.Content>
     <Navigation.Footer>
-      <a href="/settings" class={[anchorRail, "/settings" === page.url.pathname && "preset-tonal-primary"]} title="Settings" aria-label="Settings">
+      <Navigation.TriggerAnchor href="/settings" class={{"preset-filled-primary-500": page.url.pathname == "/settings"}}>
         <SettingsIcon class="size-5" />
-        <span class="text-xs">Settings</span>
-      </a>
+        <Navigation.TriggerText>Settings</Navigation.TriggerText>
+      </Navigation.TriggerAnchor>
     </Navigation.Footer>
   </Navigation>
   <!-- --- -->
